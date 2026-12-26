@@ -19,6 +19,8 @@ nav a{text-decoration:none;font-size:15px;font-weight:600;color:#eee}nav a:hover
 .eyebrow{color:var(--y);font-weight:800;letter-spacing:.14em;font-size:13px;text-transform:uppercase}
 h1{font-size:clamp(36px,5.6vw,62px);line-height:1.02;letter-spacing:-1.5px;margin:16px 0 20px;font-weight:900}
 h1 .y{color:var(--y)} .lead{font-size:clamp(18px,2.4vw,22px);color:#d8d8d8;max-width:560px}
+.tagline{margin-top:20px;font-weight:900;letter-spacing:.01em;line-height:1.2;white-space:nowrap;font-size:clamp(13.5px,4.4vw,27px);color:#fff}
+.tagline .y{color:var(--y)}
 .ctaRow{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
 .btn{display:inline-block;text-decoration:none;font-weight:800;padding:16px 28px;border-radius:999px;font-size:17px;border:2px solid var(--y)}
 .btnY{background:var(--y);color:#000}.btnO{background:transparent;color:#fff;border-color:#555}.btnK{background:#000;color:var(--y);border-color:#000}
@@ -93,7 +95,8 @@ footer a{color:#ddd;text-decoration:none}footer a:hover{color:var(--y)}
 <section class="hero"><div class="wrap heroGrid"><div>
 <svg class="heroKite" viewBox="0 0 130 78" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="104GO yellow kite"><path d="M2 56 Q26 52 46 42" fill="none" stroke="#ffc400" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/><polygon points="34,18 126,8 76,38" fill="#ffd23f"/><polygon points="76,38 126,8 60,50" fill="#f0a500"/><polygon points="68,40 86,74 54,48" fill="#d98e00"/><polygon points="48,48 76,38 56,56" fill="#ffc400"/></svg><p class="eyebrow">Detroit · Launching soon</p>
 <h1>Stranded?<br>Help is <span class="y">minutes</span> away, not hours.</h1>
-<p class="lead">Flat tire, dead battery, empty tank — a nearby 104GO responder accepts your job and heads to you in minutes, for one fixed price. No subscription. No tow truck. <b style="color:#fff">WE DON'T TOW — WE HELP U GO.</b></p>
+<p class="lead">Flat tire, dead battery, empty tank — a nearby 104GO responder accepts your job and heads to you in minutes, for one fixed price. No subscription. No tow truck.</p>
+<p class="tagline">WE DON'T TOW — <span class="y">WE HELP U GO!</span></p>
 <div class="ctaRow"><a class="btn btnY" href="mailto:moegamal@icloud.com?subject=104GO%20Detroit%20customer%20list&amp;body=First%20name%3A%20%0ALast%20name%3A%20%0APhone%20number%3A%20%0AEmail%3A%20%0AZip%20code%3A%20">Reserve your spot</a><a class="btn btnO" href="responder.html">Earn as a responder</a></div>
 <p class="beta">● <b>Private beta</b> — the app is in TestFlight testing now. Detroit public launch is next.</p>
 </div><div><div class="phone"><div class="notch"></div><div class="screen">
@@ -142,7 +145,7 @@ footer a{color:#ddd;text-decoration:none}footer a:hover{color:var(--y)}
 <p style="margin-top:12px;font-weight:800">★ Founding 100: the first 100 responders are Founding Responders — grandfathered into future reward points when rewards launch.</p>
 </div><div class="signup"><label for="rphone">Your phone number</label>
 <input id="rphone" type="tel" inputmode="tel" placeholder="(313) 555-0100" autocomplete="tel">
-<button onclick="signupGo('rphone','104GO Founding 100 responder application','First name: \nLast name: \nPhone number: \nEmail: \nZip code: \nCar year and model: \nTools they have: \nAvailability (days/hours): \nAre you 18 or older? (yes/no): \nValid driver’s license? (yes/no): \nOwn car insurance? (yes/no): ')">Get started →</button>
+<button onclick="signupGo('rphone','104GO Founding 100 responder application','First name: \nLast name: \nPhone number: \nEmail: \nZip code: \nCar year and model: \nTools you have: \nAvailability (days/hours): \nAre you 18 or older? (yes/no): \nValid driver’s license? (yes/no): \nOwn car insurance? (yes/no): ')">Get started →</button>
 <p>Tapping Get started opens your email app with a few fields to complete — no account, no password. We'll reply with responder onboarding steps before launch.</p></div></div></div></section>
 
 <section class="dark"><div class="wrap heroGrid"><div>
